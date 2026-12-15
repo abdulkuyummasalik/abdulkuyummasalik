@@ -1,0 +1,49 @@
+<svg width="900" height="200" viewBox="0 0 900 200" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Khoyum Masalik — Software Engineer at KM DevWorks. Building Laravel and React systems for Indonesian clients.">
+  <title>Khoyum Masalik — Software Engineer · KM DevWorks</title>
+  <style>
+    @keyframes blink {
+      0%, 100% { opacity: 1; }
+      50%       { opacity: 0; }
+    }
+    .cursor { animation: blink 1.1s step-end infinite; }
+    @media (prefers-reduced-motion: reduce) {
+      .cursor { animation: none; opacity: 1; }
+    }
+  </style>
+
+  <!-- Background -->
+  <rect width="900" height="200" fill="#0f172a"/>
+
+  <!-- Left accent bar -->
+  <rect x="0" y="0" width="4" height="200" fill="#10b981" rx="1"/>
+
+  <!-- Right side: abstract code-line decoration -->
+  <rect x="668" y="38"  width="180" height="2" fill="#1e293b" rx="1"/>
+  <rect x="668" y="56"  width="118" height="2" fill="#1e293b" rx="1"/>
+  <rect x="668" y="74"  width="208" height="2" fill="#1e293b" rx="1"/>
+  <rect x="668" y="92"  width="88"  height="2" fill="#1e293b" rx="1"/>
+  <rect x="668" y="110" width="152" height="2" fill="#1e293b" rx="1"/>
+  <rect x="668" y="128" width="198" height="2" fill="#1e293b" rx="1"/>
+  <rect x="668" y="146" width="108" height="2" fill="#1e293b" rx="1"/>
+  <rect x="668" y="164" width="168" height="2" fill="#1e293b" rx="1"/>
+
+  <!-- Emerald dot accent (top-right corner) -->
+  <circle cx="876" cy="24" r="4" fill="#10b981" opacity="0.6"/>
+  <circle cx="860" cy="24" r="3" fill="#10b981" opacity="0.3"/>
+  <circle cx="847" cy="24" r="2" fill="#10b981" opacity="0.15"/>
+
+  <!-- Name -->
+  <text x="24" y="68" font-family="'Courier New',Courier,monospace" font-size="44" font-weight="700" fill="#f1f5f9" letter-spacing="-0.5">Khoyum Masalik</text>
+
+  <!-- Role + Agency -->
+  <text x="24" y="104" font-family="'Courier New',Courier,monospace" font-size="16" fill="#10b981">Software Engineer · KM DevWorks</text>
+
+  <!-- Tagline -->
+  <text x="24" y="136" font-family="'Courier New',Courier,monospace" font-size="13" fill="#94a3b8">Building Laravel + React systems for Indonesian clients.</text>
+
+  <!-- Terminal prompt -->
+  <text x="24" y="170" font-family="'Courier New',Courier,monospace" font-size="13" fill="#475569">~/kmdevworks $</text>
+
+  <!-- Blinking cursor -->
+  <rect x="186" y="156" width="9" height="16" fill="#10b981" class="cursor"/>
+</svg>
